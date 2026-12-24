@@ -1,22 +1,19 @@
-# Hari Haran — GitHub Pages Portfolio
+# Hari Haran — Modern Portfolio
 
-A responsive dark developer portfolio inspired by the supplied reference screenshot.
+Modern, responsive dark portfolio built with plain HTML and CSS.
 
-## Publish with GitHub Pages
+## Deploy to the existing GitHub Pages site
 
-1. Create a **public** GitHub repository named `hariharan2807.github.io`.
-2. Upload `index.html`, `style.css`, and this `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch **main** and folder **/ (root)**, then Save.
-6. After GitHub finishes publishing, visit: https://hariharan2807.github.io/
+1. Download and unzip this package.
+2. Open your repository: https://github.com/hariharan2807/hariharan2807.github.io
+3. Replace the existing `index.html` and `style.css` with the files in this folder.
+4. Commit the changes to the `main` branch.
+5. Wait for GitHub Pages to redeploy, then refresh https://hariharan2807.github.io/
 
-## Personalize before publishing
+## Update before publishing
 
-In `index.html`, replace:
-- `your-email@example.com` with your public contact email.
-- The LinkedIn URL with your actual profile URL.
-- The avatar initials `HH` with an image if you want to use your photo.
-- Project summaries with public project names, links, and accurate details.
+- Replace `your-email@example.com` with your actual public email address (there are two occurrences).
+- Replace the LinkedIn placeholder URL with your actual profile URL (there are two occurrences).
+- Review project summaries and only add details you are comfortable sharing publicly.
 
-The page uses Google Fonts; it falls back to system fonts if they are unavailable.
+No build tools or npm installation are required.
